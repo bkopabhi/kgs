@@ -1,0 +1,725 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kailash Fertilizers | Enhancing Indian Agriculture Since 1972</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-green: #2e7d32;
+            --secondary-green: #4caf50;
+            --light-green: #e8f5e9;
+            --dark-green: #1b5e20;
+            --accent-yellow: #ffc107;
+            --light-gray: #f8f9fa;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Roboto', sans-serif;
+            color: #333;
+            line-height: 1.6;
+        }
+        
+        h1, h2, h3, h4, h5 {
+            font-family: 'Poppins', sans-serif;
+            font-weight: 600;
+        }
+        
+        .navbar-brand {
+            font-weight: 700;
+            font-size: 1.8rem;
+            color: var(--dark-green) !important;
+        }
+        
+        .nav-link {
+            font-weight: 500;
+        }
+        
+        .hero-section {
+            background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('https://images.unsplash.com/photo-1500382017468-9049fed747ef?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            padding: 120px 0;
+            text-align: center;
+        }
+        
+        .hero-section h1 {
+            font-size: 3rem;
+            margin-bottom: 20px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+        }
+        
+        .hero-section p {
+            font-size: 1.2rem;
+            max-width: 800px;
+            margin: 0 auto 30px;
+        }
+        
+        .section-title {
+            color: var(--dark-green);
+            position: relative;
+            padding-bottom: 15px;
+            margin-bottom: 40px;
+        }
+        
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 80px;
+            height: 4px;
+            background-color: var(--accent-yellow);
+        }
+        
+        .center-title .section-title::after {
+            left: 50%;
+            transform: translateX(-50%);
+        }
+        
+        .about-section {
+            padding: 80px 0;
+            background-color: var(--light-gray);
+        }
+        
+        .about-section .highlight {
+            background-color: var(--light-green);
+            padding: 30px;
+            border-radius: 10px;
+            border-left: 5px solid var(--primary-green);
+        }
+        
+        .timeline {
+            position: relative;
+            max-width: 800px;
+            margin: 40px auto;
+        }
+        
+        .timeline::after {
+            content: '';
+            position: absolute;
+            width: 6px;
+            background-color: var(--primary-green);
+            top: 0;
+            bottom: 0;
+            left: 50%;
+            margin-left: -3px;
+        }
+        
+        .timeline-item {
+            padding: 10px 40px;
+            position: relative;
+            width: 50%;
+            box-sizing: border-box;
+        }
+        
+        .timeline-item:nth-child(odd) {
+            left: 0;
+        }
+        
+        .timeline-item:nth-child(even) {
+            left: 50%;
+        }
+        
+        .timeline-content {
+            padding: 20px;
+            background-color: white;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+        
+        .timeline-content h4 {
+            color: var(--primary-green);
+        }
+        
+        .contact-section {
+            padding: 80px 0;
+            background-color: white;
+        }
+        
+        .contact-card {
+            background-color: white;
+            border-radius: 15px;
+            padding: 30px;
+            height: 100%;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            border-top: 5px solid var(--primary-green);
+            text-align: center;
+        }
+        
+        .contact-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 35px rgba(0,0,0,0.12);
+        }
+        
+        .contact-icon {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            background-color: var(--light-green);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 25px;
+            color: var(--primary-green);
+            font-size: 32px;
+        }
+        
+        .contact-info-item {
+            margin-bottom: 10px;
+        }
+        
+        .contact-info-item h5 {
+            color: var(--dark-green);
+            margin-bottom: 10px;
+            font-size: 1.2rem;
+        }
+        
+        .contact-info-item p {
+            color: #555;
+            margin-bottom: 5px;
+        }
+        
+        .contact-link {
+            color: var(--primary-green);
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+        
+        .contact-link:hover {
+            color: var(--dark-green);
+            text-decoration: underline;
+        }
+        
+        .location-map {
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+            margin-top: 30px;
+        }
+        
+        .location-map iframe {
+            width: 100%;
+            height: 350px;
+            border: none;
+        }
+        
+        .contact-headquarters {
+            background-color: var(--light-green);
+            border-radius: 15px;
+            padding: 30px;
+            margin-top: 30px;
+        }
+        
+        .footer {
+            background-color: var(--dark-green);
+            color: white;
+            padding: 40px 0 20px;
+        }
+        
+        .footer h5 {
+            color: var(--accent-yellow);
+            margin-bottom: 20px;
+        }
+        
+        .footer-links a {
+            color: #ddd;
+            text-decoration: none;
+            display: block;
+            margin-bottom: 10px;
+            transition: color 0.3s;
+        }
+        
+        .footer-links a:hover {
+            color: var(--accent-yellow);
+        }
+        
+        .copyright {
+            text-align: center;
+            padding-top: 20px;
+            margin-top: 30px;
+            border-top: 1px solid rgba(255,255,255,0.1);
+            color: #aaa;
+            font-size: 0.9rem;
+        }
+        
+        .whatsapp-float {
+            position: fixed;
+            width: 60px;
+            height: 60px;
+            bottom: 40px;
+            right: 40px;
+            background-color: #25d366;
+            color: #FFF;
+            border-radius: 50px;
+            text-align: center;
+            font-size: 30px;
+            box-shadow: 2px 2px 10px rgba(0,0,0,0.2);
+            z-index: 1000;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.3s ease;
+        }
+        
+        .whatsapp-float:hover {
+            background-color: #128C7E;
+            transform: scale(1.1);
+            text-decoration: none;
+            color: white;
+        }
+        
+        /* Responsive adjustments */
+        @media (max-width: 768px) {
+            .hero-section {
+                padding: 80px 0;
+            }
+            
+            .hero-section h1 {
+                font-size: 2.2rem;
+            }
+            
+            .timeline::after {
+                left: 31px;
+            }
+            
+            .timeline-item {
+                width: 100%;
+                padding-left: 70px;
+                padding-right: 25px;
+            }
+            
+            .timeline-item:nth-child(even) {
+                left: 0;
+            }
+            
+            .whatsapp-float {
+                width: 50px;
+                height: 50px;
+                bottom: 20px;
+                right: 20px;
+                font-size: 25px;
+            }
+            
+            .contact-card {
+                margin-bottom: 30px;
+            }
+        }
+        
+        .btn-primary {
+            background-color: var(--primary-green);
+            border-color: var(--primary-green);
+            padding: 10px 25px;
+            font-weight: 500;
+        }
+        
+        .btn-primary:hover {
+            background-color: var(--dark-green);
+            border-color: var(--dark-green);
+        }
+        
+        .btn-outline-primary {
+            color: var(--primary-green);
+            border-color: var(--primary-green);
+        }
+        
+        .btn-outline-primary:hover {
+            background-color: var(--primary-green);
+            border-color: var(--primary-green);
+        }
+        
+        .nav-link.active {
+            color: var(--primary-green) !important;
+            font-weight: 600;
+        }
+        
+        .branches-list {
+            columns: 2;
+            margin-top: 15px;
+        }
+        
+        .branches-list li {
+            margin-bottom: 8px;
+            list-style-type: none;
+            position: relative;
+            padding-left: 20px;
+        }
+        
+        .branches-list li::before {
+            content: "✓";
+            color: var(--primary-green);
+            position: absolute;
+            left: 0;
+            font-weight: bold;
+        }
+        
+        @media (max-width: 576px) {
+            .branches-list {
+                columns: 1;
+            }
+        }
+    </style>
+</head>
+<body data-bs-spy="scroll" data-bs-target="#navbar" data-bs-offset="100">
+    <!-- Navigation -->
+    <nav id="navbar" class="navbar navbar-expand-lg navbar-light bg-white fixed-top shadow-sm">
+        <div class="container">
+            <a class="navbar-brand" href="#">
+                <i class="fas fa-seedling me-2"></i>Kailash Fertilizers
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#home">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about">About Us</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+        <div class="container">
+            <h1>Enhancing Indian Agriculture Since 1972</h1>
+            <p>Kailash Fertilizers is committed to transforming farming practices and improving farmers' livelihoods through innovative solutions, quality products, and sustainable agriculture practices.</p>
+            <a href="#about" class="btn btn-primary btn-lg me-3">Learn More</a>
+            <a href="#contact" class="btn btn-outline-primary btn-lg">Contact Us</a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8 mx-auto text-center">
+                    <h2 class="section-title">About Kailash Fertilizers</h2>
+                    <p class="lead mb-5">For over 50 years, we have been at the forefront of agricultural innovation, addressing the challenges faced by Indian farmers and providing solutions that increase productivity and sustainability.</p>
+                </div>
+            </div>
+            
+            <div class="row mb-5">
+                <div class="col-lg-10 mx-auto">
+                    <div class="highlight">
+                        <p>In the 1970s, Indian agriculture faced challenges like outdated fertilizers, micronutrient deficiencies, and limited market access for farmers. To address these issues, the Kailash Fertilizers Nanded, founded in 1972, aimed to enhance farming methods and improve farmers' livelihoods.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="row">
+                <div class="col-lg-10 mx-auto">
+                    <h3 class="mb-4 text-center">Our Journey & Expansion</h3>
+                    <div class="timeline">
+                        <div class="timeline-item">
+                            <div class="timeline-content">
+                                <h4>1972</h4>
+                                <p>Kailash Fertilizers was founded in Nanded to address agricultural challenges and improve farming methods.</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-content">
+                                <h4>2004</h4>
+                                <p>Under the Multi-State Co-operative Societies Act, Krushna Godavari KBBUVVSS Ltd. was established to tackle agricultural challenges by providing superior farmer extension services.</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-content">
+                                <h4>2008</h4>
+                                <p>Initiated expansion of business network across Maharashtra and nationwide to supply a wide range of fertilizers and crop protection products.</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-content">
+                                <h4>Present Day</h4>
+                                <p>Our network now spans across Maharashtra including Pandharpur, Karad, Kolhapur, Dharashiv, Nanded, Tamsa, Kavathe Mahankal, Belgaum, Vijaypur, Raibag and nationwide.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="row mt-5">
+                <div class="col-lg-10 mx-auto">
+                    <h3 class="mb-4 text-center">Our Focus: Doubling Farmers' Income</h3>
+                    <div class="row">
+                        <div class="col-md-6 mb-4">
+                            <div class="card h-100 border-0 shadow-sm">
+                                <div class="card-body">
+                                    <h5 class="card-title text-primary"><i class="fas fa-leaf me-2"></i>Crop Productivity</h5>
+                                    <p class="card-text">Enhancing crop yields through quality fertilizers and modern agricultural techniques.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 mb-4">
+                            <div class="card h-100 border-0 shadow-sm">
+                                <div class="card-body">
+                                    <h5 class="card-title text-primary"><i class="fas fa-tractor me-2"></i>Resource Efficiency</h5>
+                                    <p class="card-text">Optimizing the use of resources to reduce costs and increase profitability for farmers.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 mb-4">
+                            <div class="card h-100 border-0 shadow-sm">
+                                <div class="card-body">
+                                    <h5 class="card-title text-primary"><i class="fas fa-seedling me-2"></i>Cropping Intensity</h5>
+                                    <p class="card-text">Promoting multiple cropping systems to maximize land utilization throughout the year.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 mb-4">
+                            <div class="card h-100 border-0 shadow-sm">
+                                <div class="card-body">
+                                    <h5 class="card-title text-primary"><i class="fas fa-dna me-2"></i>Diversification</h5>
+                                    <p class="card-text">Encouraging diversification into high-value crops and integrated farming systems.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8 mx-auto text-center">
+                    <h2 class="section-title center-title">Contact Us</h2>
+                    <p class="lead mb-5">Get in touch with us for inquiries about our products, services, or partnership opportunities. We're here to help you grow.</p>
+                </div>
+            </div>
+            
+            <div class="row mb-5">
+                <div class="col-md-4 mb-4">
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div class="contact-info-item">
+                            <h5>Call Us</h5>
+                            <p><a href="tel:+911234567890" class="contact-link">+91 12345 67890</a></p>
+                            <p><a href="tel:+911234567891" class="contact-link">+91 12345 67891</a></p>
+                            <p class="mt-3">Office Hours:</p>
+                            <p>Monday - Friday: 9:00 AM - 6:00 PM</p>
+                            <p>Saturday: 9:00 AM - 2:00 PM</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-4 mb-4">
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="contact-info-item">
+                            <h5>Email Us</h5>
+                            <p><a href="mailto:info@kailashfertilizers.com" class="contact-link">info@kailashfertilizers.com</a></p>
+                            <p><a href="mailto:sales@kailashfertilizers.com" class="contact-link">sales@kailashfertilizers.com</a></p>
+                            <p><a href="mailto:support@kailashfertilizers.com" class="contact-link">support@kailashfertilizers.com</a></p>
+                            <p class="mt-3">We typically respond within 24 hours</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-4 mb-4">
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="contact-info-item">
+                            <h5>Visit Us</h5>
+                            <p><strong>Head Office:</strong></p>
+                            <p>Kailash Fertilizers</p>
+                            <p>Nanded, Maharashtra 431605</p>
+                            <p>India</p>
+                            <p class="mt-3"><strong>Warehouse:</strong></p>
+                            <p>Industrial Area, Nanded</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="row">
+                <div class="col-lg-8 mx-auto">
+                    <div class="contact-headquarters">
+                        <h4 class="text-center mb-4">Our Headquarters</h4>
+                        <div class="location-map">
+                            <!-- This is a placeholder for Google Maps embed -->
+                            <div style="width: 100%; height: 350px; background-color: #e9ecef; display: flex; align-items: center; justify-content: center; color: #666;">
+                                <div class="text-center">
+                                    <i class="fas fa-map-marked-alt fa-3x mb-3"></i>
+                                    <p>Map Location: Kailash Fertilizers, Nanded, Maharashtra</p>
+                                    <a href="https://maps.google.com/?q=Kailash+Fertilizers+Nanded+Maharashtra" target="_blank" class="btn btn-sm btn-primary mt-2">Open in Google Maps</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="row mt-5">
+                <div class="col-lg-10 mx-auto">
+                    <div class="card border-0 shadow-sm">
+                        <div class="card-body">
+                            <h4 class="text-center mb-4">Our Network Across Maharashtra</h4>
+                            <p class="text-center mb-4">We have a strong presence across Maharashtra with offices and distribution centers in key agricultural regions:</p>
+                            <div class="row">
+                                <div class="col-md-6">
+                                    <ul class="branches-list">
+                                        <li>Pandharpur</li>
+                                        <li>Karad</li>
+                                        <li>Kolhapur</li>
+                                        <li>Dharashiv</li>
+                                        <li>Nanded</li>
+                                    </ul>
+                                </div>
+                                <div class="col-md-6">
+                                    <ul class="branches-list">
+                                        <li>Tamsa</li>
+                                        <li>Kavathe Mahankal</li>
+                                        <li>Belgaum</li>
+                                        <li>Vijaypur</li>
+                                        <li>Raibag</li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <p class="text-center mt-4">Plus nationwide distribution network across India.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <h5>Kailash Fertilizers</h5>
+                    <p>Enhancing Indian agriculture since 1972 through innovative solutions and sustainable practices.</p>
+                    <div class="social-icons mt-3">
+                        <a href="#" class="text-white me-3"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="text-white me-3"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="text-white me-3"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" class="text-white"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <h5>Quick Links</h5>
+                    <div class="footer-links">
+                        <a href="#home">Home</a>
+                        <a href="#about">About Us</a>
+                        <a href="#contact">Contact</a>
+                        <a href="#">Products</a>
+                        <a href="#">Services</a>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-12 mb-4">
+                    <h5>Contact Information</h5>
+                    <p><i class="fas fa-map-marker-alt me-2"></i> Kailash Fertilizers, Nanded, Maharashtra</p>
+                    <p><i class="fas fa-phone me-2"></i> +91 12345 67890</p>
+                    <p><i class="fas fa-envelope me-2"></i> info@kailashfertilizers.com</p>
+                    <p><i class="fas fa-clock me-2"></i> Mon-Fri: 9AM-6PM, Sat: 9AM-2PM</p>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2023 Kailash Fertilizers. All rights reserved.</p>
+                <p class="mb-0">Founded in 1972 | Enhancing Farmer Livelihoods</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Floating Icon -->
+    <a href="https://wa.me/911234567890?text=Hello%20Kailash%20Fertilizers,%20I%20would%20like%20to%20know%20more%20about%20your%20products" class="whatsapp-float" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Bootstrap JS Bundle with Popper -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <script>
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                
+                const targetId = this.getAttribute('href');
+                if(targetId === '#') return;
+                
+                const targetElement = document.querySelector(targetId);
+                if(targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 80,
+                        behavior: 'smooth'
+                    });
+                    
+                    // Update active nav link
+                    document.querySelectorAll('.nav-link').forEach(link => {
+                        link.classList.remove('active');
+                    });
+                    this.classList.add('active');
+                }
+            });
+        });
+        
+        // Update active nav link on scroll
+        window.addEventListener('scroll', function() {
+            let current = '';
+            const sections = document.querySelectorAll('section');
+            
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop;
+                const sectionHeight = section.clientHeight;
+                if(pageYOffset >= (sectionTop - 100)) {
+                    current = section.getAttribute('id');
+                }
+            });
+            
+            document.querySelectorAll('.nav-link').forEach(link => {
+                link.classList.remove('active');
+                if(link.getAttribute('href') === `#${current}`) {
+                    link.classList.add('active');
+                }
+            });
+        });
+        
+        // Add click effect to contact cards
+        document.querySelectorAll('.contact-card').forEach(card => {
+            card.addEventListener('click', function() {
+                // Find the first link in the card and open it
+                const link = this.querySelector('a');
+                if(link && link.href) {
+                    // For email and phone links, don't navigate away
+                    if(link.href.startsWith('tel:') || link.href.startsWith('mailto:')) {
+                        return; // Let the default action happen
+                    }
+                }
+            });
+        });
+    </script>
+</body>
+</html>
